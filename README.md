@@ -1,0 +1,3 @@
+# Bhoomi Patel portfolio
+Static HTML/CSS/JS professional portfolio. Open index.html locally, or publish the repository root with GitHub Pages. 
+The two interactive project demonstrations are new browser simulations, not original coursework code. Replace the demo source references with Bhoomi's verified original repositories when available. Add verified LinkedIn and personal GitHub URLs before public release. The contact page targets the requested Jit380/bhoommiportfolio repository; issue templates are included. The résumé PDF and private contact details are not included. Review biographical copy with Bhoomi before publishing.
